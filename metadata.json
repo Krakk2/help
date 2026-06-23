@@ -1,0 +1,6 @@
+{
+  "name": "Кризис на Границе 2026",
+  "description": "Интерактивный геополитический анализ пограничного кризиса между Украиной и Беларусью на конец июня 2026 года с визуализациями, сценариями и источниками.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
